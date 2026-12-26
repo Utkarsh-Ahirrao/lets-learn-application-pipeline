@@ -1,4 +1,4 @@
-# 🚀 NextOps Frontend: Azure DevOps CI/CD Pipeline
+# 🚀 Lets Learn: Application CI/CD Pipeline
 
 > Build a Node.js frontend with **Azure Pipelines** and deploy it to an **Azure Linux VM** running **Nginx**, over **SSH**.
 
